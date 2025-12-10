@@ -1,0 +1,71 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+
+.navbar {
+  background-color: #2f5d50 !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+
+.hero-section {
+  background-color: #2f5d50;
+  padding: 5rem 1rem;
+}
+
+.hero-section h1,
+.hero-section p {
+  color: #ffffff;
+}
+
+
+section {
+  padding: 4rem 0;
+}
+
+.section-alt {
+  background-color: #f4f1ec;
+}
+
+
+h1, h2, h3 {
+  color: #2f5d50;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.btn-outline-light {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #2f5d50;
+}
+
+
+.footer-dark {
+  background-color: #2f5d50;
+  color: #ffffff;
+}
